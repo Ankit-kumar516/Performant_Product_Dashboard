@@ -1,0 +1,115 @@
+:root {
+  --text: #5a6171;
+  --text-h: #10131a;
+  --bg: #f5f3ef;
+  --border: #dbd7cf;
+  --code-bg: #ece8df;
+  --accent: #6f2dbd;
+  --accent-bg: rgba(111, 45, 189, 0.12);
+  --accent-border: rgba(111, 45, 189, 0.4);
+  --social-bg: rgba(236, 232, 223, 0.7);
+  --shadow:
+    rgba(20, 15, 26, 0.12) 0 14px 28px -16px, rgba(20, 15, 26, 0.08) 0 8px 12px -8px;
+
+  --sans: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --heading: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #b2b8c7;
+    --text-h: #f5f7fb;
+    --bg: #10131a;
+    --border: #2a3141;
+    --code-bg: #1a2030;
+    --accent: #c08cff;
+    --accent-bg: rgba(192, 140, 255, 0.14);
+    --accent-border: rgba(192, 140, 255, 0.45);
+    --social-bg: rgba(27, 31, 42, 0.6);
+    --shadow:
+      rgba(0, 0, 0, 0.5) 0 14px 28px -16px, rgba(0, 0, 0, 0.3) 0 8px 12px -8px;
+  }
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(192, 140, 255, 0.2), transparent 28%),
+    radial-gradient(circle at top right, rgba(111, 45, 189, 0.12), transparent 24%),
+    var(--bg);
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+  line-height: 1.05;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 4vw, 4.5rem);
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+* {
+  box-sizing: border-box;
+}
